@@ -1,0 +1,22 @@
+# Database lokal SQLite (dibuat & diisi data contoh otomatis saat dijalankan)
+data/*.sqlite
+data/*.sqlite3
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/*.db
+
+# Log & file sementara
+logs/
+*.log
+*.tmp
+
+# Environment & kredensial lokal
+.env
+.env.*
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
